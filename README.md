@@ -12,13 +12,13 @@ This action builds a Monkey C barrel, a library of related code and resource inf
 | release     | ✘       | `boolean`| `false` | Strip debug information |
 | typecheck   | ✘       | `integer`| 2       | Type check [0=off, 1=gradual, 2=informative, 3=strict] |
 | warn        | ✘       | `boolean`| `true`  | Show compiler warnings |
-| additionalArgs | ✘    | `string` | `''`    | Addition flags passed to barrelbuild |
+| additionalArgs | ✘    | `string` | `''`    | Additional flags passed to barrelbuild |
 
 ## Example usage
 
 ```yaml
 - name: Build barrel
-  uses: 'appeltanspieter/connectiq-build-barrel@v1'
+  uses: 'AppeltansPieter/connectiq-build-barrel@v1'
   with:
     jungleFile: './monkey.jungle'
     outputPath: 'bin/BarrelName-VERSION.barrel'
